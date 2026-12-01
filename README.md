@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://xiaosang.cc/fourier-atlas/">▶ 在线体验</a>
+  <a href="https://tools.xiaosang.cc/fourier-atlas/">▶ 在线体验</a>
   ·
-  <a href="https://xiaosang.cc/fourier-atlas/pure">纯净模式</a>
+  <a href="https://tools.xiaosang.cc/fourier-atlas/pure">纯净模式</a>
   ·
   <a href="https://github.com/holynova/fourier-atlas">GitHub 仓库</a>
 </p>
